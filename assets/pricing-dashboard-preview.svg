@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#0f172a"/>
+  <rect x="80" y="80" width="1440" height="840" rx="44" fill="#f8fafc"/>
+  <rect x="130" y="150" width="1340" height="90" rx="20" fill="#dbeafe"/>
+  <text x="160" y="207" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0f172a">Dashboard Summary</text>
+  <text x="160" y="310" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#334155">A simple summary built from your own assumptions</text>
+  <rect x="160" y="390" width="1280" height="360" rx="24" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+  <line x1="160" y1="480" x2="1440" y2="480" stroke="#cbd5e1" stroke-width="3"/>
+  <line x1="160" y1="570" x2="1440" y2="570" stroke="#e2e8f0" stroke-width="3"/>
+  <line x1="160" y1="660" x2="1440" y2="660" stroke="#e2e8f0" stroke-width="3"/>
+  <line x1="500" y1="390" x2="500" y2="750" stroke="#e2e8f0" stroke-width="3"/>
+  <line x1="940" y1="390" x2="940" y2="750" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="205" y="447" font-family="Arial" font-size="30" font-weight="700" fill="#1e293b">Input</text>
+  <text x="545" y="447" font-family="Arial" font-size="30" font-weight="700" fill="#1e293b">Formula</text>
+  <text x="985" y="447" font-family="Arial" font-size="30" font-weight="700" fill="#1e293b">Output</text>
+  <text x="205" y="535" font-family="Arial" font-size="28" fill="#475569">Your numbers</text>
+  <text x="545" y="535" font-family="Arial" font-size="28" fill="#475569">Transparent math</text>
+  <text x="985" y="535" font-family="Arial" font-size="28" fill="#475569">Estimated result</text>
+  <circle cx="270" cy="710" r="28" fill="#22c55e"/><circle cx="705" cy="710" r="28" fill="#3b82f6"/><circle cx="1145" cy="710" r="28" fill="#f97316"/>
+  <text x="160" y="845" font-family="Arial" font-size="26" fill="#64748b">Original listing asset — final marketplace screenshots should be captured from actual workbook before publication.</text>
+</svg>
